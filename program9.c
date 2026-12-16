@@ -1,18 +1,3 @@
-AIM 
-        To write a program to Generate the Fibonacci sequence up to a given number using functions. 
-ALGORITHM 
-1.	Start the program.
-2.	Declare a structure Student to store student details.
-3.	Declare a union Contact to store either a phone number or an email.
-4.	Read the student details from the user.
-5.	Store the details in a structure variable.Store the contact information using the union.
-6.	Open a file in write mode using fopen().Write the student details into the file using fprintf().Close the file using fclose().
-7.	Open the same file in read mode.
-8.	Read and display the stored student details.
-9.	Close the file.
-10.	Stop the program. 
-
-PROGRAM 
 #include <stdio.h>
 struct Student{
     int rollno;
