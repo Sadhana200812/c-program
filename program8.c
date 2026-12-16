@@ -1,21 +1,5 @@
 
-AIM 
-To develop a C program to demonstrate the use of pointers, different parameter passing techniques, and dynamic memory allocation 
-ALGORITHM 
-1.	Start the program.
-2.	Declare integer variables a, b, res, and a pointer ptr.
-3.	Read two integer values from the user.
-4.	Demonstrate pointer usage by storing the address of a in ptr.
-5.	Call a function using call by value to calculate the sum of two numbers.
-6.	Call another function using call by reference by passing the addresses of the variables.
-7.	Allocate memory dynamically using malloc().
-8.	Read the required number of elements into the dynamically allocated memory.
-9.	Calculate the sum of the dynamically allocated array elements.
-10.	Display the results.
-11.	Release the allocated memory using free().
-12.	Stop the program.
-
-PROGRAM 
+ 
 #include <stdio.h>
 #include <stdlib.h>
 /* Call by Value */
